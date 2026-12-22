@@ -12,3 +12,14 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@langchain/langgraph-sdk@1.12.1'
   - '@langchain/langgraph@1.4.19'
+# Security floors for transitive deps flagged by pnpm audit (advisories published
+# after Oct 2026). Each stays on the major its parent already resolved.
+overrides:
+  cross-spawn@7: ^7.1.1
+  hono@4: ^4.13.16
+  '@hono/node-server@2': ^2.1.6
+  body-parser@2: ^2.4.0
+  qs@6: ^6.16.1
+  fast-uri@3: ^3.1.9
+  ip-address@10: ^10.7.4
+  semver@7: ^7.8.6
