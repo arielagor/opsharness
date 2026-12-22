@@ -16,8 +16,8 @@
     "@opsharness/core": "workspace:*",
     "@opsharness/db": "workspace:*",
     "graphql": "16.14.2",
-    "graphql-yoga": "5.24.1",
-    "next": "16.3.8",
+    "graphql-yoga": "5.24.6",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "0.0.1"
